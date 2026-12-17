@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "shap": "0.50.0",
+  "source": "UNSW-NB15 benchmark (pinned mirror; no raw records redistributed)",
+  "files": {
+    "train": {
+      "name": "UNSW_NB15_training-set.csv",
+      "rows": 175341,
+      "sha256": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6"
+    },
+    "test": {
+      "name": "UNSW_NB15_testing-set.csv",
+      "rows": 82332,
+      "sha256": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c"
+    }
+  },
+  "feature_count": 42,
+  "excluded_columns": [
+    "id",
+    "attack_cat",
+    "label"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "shap_version": "0.50.0",
+  "global_sample_rows": 128,
+  "max_probability_additivity_error": 1.4432899320127035e-15,
+  "local_test_row_index": 0,
+  "local_actual_label": 0,
+  "local_predicted_label": 1,
+  "local_example_type": "false positive",
+  "local_attack_probability": 0.8811418131027763,
+  "local_base_probability": 0.6805990418751873,
+  "local_sum_contributions": 0.20054277122758932,
+  "top_features": [
+    "sttl",
+    "ct_state_ttl",
+    "dttl",
+    "state",
+    "swin"
+  ]
+}

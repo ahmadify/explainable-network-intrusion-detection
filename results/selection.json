@@ -1,0 +1,24 @@
+{
+  "selected_model": "Random forest",
+  "criterion": "highest validation average precision among learned models",
+  "fpr_budget": 0.05,
+  "threshold": 0.6798447239788892,
+  "validation_policy_metrics": {
+    "rows": 35067,
+    "threshold": 0.6798447239788892,
+    "accuracy": 0.945304702426783,
+    "balanced_accuracy": 0.946550676666527,
+    "precision": 0.9757249989162946,
+    "recall": 0.943101353333054,
+    "f1": 0.9591358445542867,
+    "false_positive_rate": 0.05,
+    "false_negative_rate": 0.056898646666945996,
+    "average_precision": 0.9962226567717201,
+    "roc_auc": 0.9919656492975957,
+    "brier_score": 0.034224402178610815,
+    "tn": 10640,
+    "fp": 560,
+    "fn": 1358,
+    "tp": 22509
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "fit_rows": 140274,
+  "validation_rows": 35067,
+  "fit_attack_fraction": 0.6806250623779175,
+  "validation_attack_fraction": 0.6806114010323095,
+  "fit_validation_overlap_fingerprints": 0,
+  "official_test_rows": 82332,
+  "test_rows_seen_in_official_train": 8541,
+  "test_rows_not_seen_in_official_train": 73791,
+  "unique_fit_fingerprints": 80821,
+  "unique_validation_fingerprints": 20219
+}
