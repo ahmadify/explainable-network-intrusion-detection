@@ -1,8 +1,7 @@
 # Learn the project before discussing it
 
-This is an AI-assisted research prototype. Read the notebook, rerun it,
-and understand the following concepts before describing the project as
-your own independent technical achievement.
+Use this guide to review the methodology, reproduce the experiment and
+understand the key concepts behind the reported results.
 
 ## The core idea
 

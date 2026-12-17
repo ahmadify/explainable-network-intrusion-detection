@@ -155,9 +155,3 @@ of explanations, and reproducible larger-scale evaluation.
 **Data credit and use:** UNSW Canberra, Nour Moustafa and Jill Slay.
 See [dataset source](https://research.unsw.edu.au/projects/unsw-nb15-dataset) and
 [references](docs/DATASET.md). Raw datasets are not redistributed here.
-
-**Development transparency:** This portfolio prototype was created with
-substantial AI coding and documentation assistance as an undergraduate
-learning exercise. Metrics are actual executed benchmark results; the
-project is intended for review, replication and study, not as a claim of
-independent mastery or novel peer-reviewed research.

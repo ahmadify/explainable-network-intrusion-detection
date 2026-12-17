@@ -24,7 +24,7 @@ threshold, and explain individual predictions? Does an alert threshold that
 meets a false-alarm budget on validation data still meet it on the official test
 partition?
 
-This is an AI-assisted, defensive learning project. It processes pre-labeled
+This is a defensive network security research prototype. It processes pre-labeled
 benchmark data offline, not live network traffic. Results should not be treated
 as production security guarantees.
 
@@ -212,7 +212,7 @@ print("Saved", len(list(OUTPUT.iterdir())), "audit artifacts to", OUTPUT.resolve
 md("""
 ## 7. Scope and next steps
 
-- This is an undergraduate-level, AI-assisted research prototype, not a
+- This is an undergraduate-level research prototype, not a
   deployed intrusion detection system.
 - The historic, partly simulated benchmark, high attack prevalence, repeated
   records and lack of independent modern traffic limit generalization.
